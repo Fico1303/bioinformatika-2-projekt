@@ -1,0 +1,32 @@
+# Ulazni podaci (veliki, ecoli_ILL.fastq prelazi GitHubov limit od 100 MB)
+*.fastq
+*.fastq.gz
+*.fasta
+*.fa
+*.fai
+
+# Poravnanja (generira ih 01_alignment.ipynb)
+*.sam
+*.bam
+*.bai
+
+# Tekst zadatka (materijal kolegija)
+Bioinfo2_project_3.docx
+
+# Python i Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Privremene datoteke Worda i sustava
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editori
+.vscode/
+.idea/
